@@ -1,0 +1,7 @@
+# WANDER
+Upload index.html and README.md to the root of a GitHub repository. In Settings > Pages, deploy from the main branch / root. Open the resulting URL in Safari and use Share > Add to Home Screen.
+
+## Apple Health bridge (manual export)
+In Apple Shortcuts, create a shortcut using Find Health Samples for Walking + Running Distance, with Start Date within the chosen calendar day. Use the daily total from Health (avoid summing overlapping phone/watch samples; if necessary read the daily total in Health manually). Convert to kilometres. Create a Dictionary with date (YYYY-MM-DD) and km (Number), then use Get Text from Input and Copy to Clipboard or Save File. Paste the JSON into WANDER's Apple Health panel and import. Example: [{"date":"2026-12-01","km":2.4}]. Reimporting a date replaces its total. No automatic HealthKit access is included. Shortcut setup and device behaviour have not been tested on iPhone.
+
+Progress is stored in localStorage on the same browser/origin. Export produces a JSON backup; restoration currently requires developer tools (set localStorage key wander-v1 to the backup JSON). No server or account required. Audio uses browser speech synthesis and original synthesized ambient tones. Photo requires internet access. Virtual itinerary is illustrative and not an actual continuous trail. Postcards are text-based collectible stamps. No background audio guarantee on iOS.
